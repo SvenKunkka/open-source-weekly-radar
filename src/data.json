@@ -1,7 +1,7 @@
 {
   "surface": "dashboard",
   "title": "开源软硬件趋势雷达 | Open-source Technology Radar",
-  "generatedAt": "2026-11-23T01:27:30Z",
+  "generatedAt": "2026-11-30T01:01:36Z",
   "status": "observed",
   "filters": [],
   "queries": {
@@ -213,12 +213,12 @@
             ]
           }
         ],
-        "collectionStatus": "fresh",
-        "metricBasis": "strict_7d",
+        "collectionStatus": "historical",
+        "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-11-23T01:03:03Z",
-        "statusNote": "直接读取 GitHub 官方周榜前八名；累计 Star 和页面标注的本周 Star 分列。",
-        "statusNoteEn": "Read the first eight entries from official weekly Trending; cumulative and weekly stars are distinct.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -294,12 +294,12 @@
             "detail": "https://api.github.com/repos/carrefinho/prospector — 820 stars, 66 forks; compared with Nov 2 baseline of 812 stars."
           }
         ],
-        "collectionStatus": "fresh",
-        "metricBasis": "cumulative",
+        "collectionStatus": "historical",
+        "metricBasis": "historical",
         "observedAt": "2026-11-23T01:27:30Z",
         "verifiedAt": "2026-11-23T01:27:30Z",
-        "statusNote": "GitHub 官方 API 复核：累计820 Star、66 Fork；较11月2日增加8 Star，非7日增量。",
-        "statusNoteEn": "Official API: 820 cumulative stars, 66 forks; 8 more stars than Nov 2, not a seven-day delta.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -311,6 +311,22 @@
       "rows": [
         {
           "rank": 1,
+          "project": "Commodore 64 second spacebar modification",
+          "date": "2026-11-25",
+          "comments": 23,
+          "category": "Keyboard ergonomics / single-hand input",
+          "summary": "A vintage Commodore 64 modification adds a long Shift key above the number row for one-handed symbol entry; the hardware modification predates the article.",
+          "url": "https://hackaday.com/2026/11/25/the-curious-case-of-the-second-spacebar/",
+          "observedAt": "2026-11-30T01:01:36Z",
+          "verifiedAt": "2026-11-30T01:01:36Z",
+          "metricBasis": "cumulative",
+          "zh": {
+            "category": "键盘人体工学／单手输入",
+            "summary": "一台改装的 Commodore 64 在数字行上方增加长条 Shift 键，方便单手输入符号；硬件改装早于本次报道，并非本周新品。"
+          }
+        },
+        {
+          "rank": 2,
           "project": "LocalDot",
           "date": "2026-11-22",
           "comments": 7,
@@ -329,7 +345,7 @@
           }
         },
         {
-          "rank": 2,
+          "rank": 3,
           "project": "Jet Studio",
           "date": "2026-11-01",
           "comments": 3,
@@ -348,7 +364,7 @@
       "source": {
         "label": "Hackaday: articles published in the review window",
         "href": "https://hackaday.com/",
-        "executedAt": "2026-11-23T01:27:30Z",
+        "executedAt": "2026-11-30T01:01:36Z",
         "filters": [
           "Publication dates: 2026-10-12 through 2026-10-19",
           "Six selected input and frontier-hardware stories, sorted by visible cumulative comments."
@@ -392,10 +408,10 @@
         ],
         "collectionStatus": "partial",
         "metricBasis": "cumulative",
-        "observedAt": "2026-11-23T01:27:30Z",
-        "verifiedAt": "2026-11-23T01:27:30Z",
-        "statusNote": "新增11月22日 LocalDot 报道；7条为文章累计评论，不是周增量；旧条目保持历史日期。",
-        "statusNoteEn": "Added Nov 22 LocalDot story; 7 comments are cumulative, not weekly growth. Older row retains its historical date.",
+        "observedAt": "2026-11-30T01:01:36Z",
+        "verifiedAt": "2026-11-30T01:01:36Z",
+        "statusNote": "11月25日报道单手输入改装；23条为累计评论，改装本身是历史案例。旧条目保留原核验时间。",
+        "statusNoteEn": "Nov 25 report on a historical keyboard modification; 23 cumulative comments, not weekly growth. Older entries retain their verification dates.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-11-16T01:00:00Z",
@@ -610,12 +626,12 @@
             ]
           }
         ],
-        "collectionStatus": "unavailable",
+        "collectionStatus": "historical",
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本次页面不可读取或无法核实当前指标；保留历史核验日期，不能视为零新增。",
-        "statusNoteEn": "Current source or metrics unavailable; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -861,12 +877,12 @@
             "detail": "Public read of https://youcanjustbuildthings.openai.chatgpt.site/ on 2026-11-03T11:29:59Z returned only the page shell. No project list or vote count verified; unavailable is not zero."
           }
         ],
-        "collectionStatus": "partial",
-        "metricBasis": "cumulative",
+        "collectionStatus": "historical",
+        "metricBasis": "historical",
         "observedAt": "2026-11-23T01:27:30Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "Arduino 新增一项已核实候选；其他平台旧记录保留历史日期，本次未全面复查。",
-        "statusNoteEn": "One newly verified Arduino candidate; other platform rows retain historical verification dates and were not comprehensively rechecked.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "platformResults": [
           {
             "platform": "Hackster.io",
@@ -1003,12 +1019,12 @@
             ]
           }
         ],
-        "collectionStatus": "partial",
+        "collectionStatus": "historical",
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本次已检查来源，未逐项核实旧记录；保留历史日期，不代表零新增。",
-        "statusNoteEn": "Source checked; historical rows not individually reverified. This does not mean zero new projects.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1199,12 +1215,12 @@
             ]
           }
         ],
-        "collectionStatus": "unavailable",
+        "collectionStatus": "historical",
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-09-02",
-        "statusNote": "本次页面不可读取或无法核实当前指标；保留历史核验日期，不能视为零新增。",
-        "statusNoteEn": "Current source or metrics unavailable; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1263,12 +1279,12 @@
             ]
           }
         ],
-        "collectionStatus": "unavailable",
+        "collectionStatus": "historical",
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本次页面不可读取或无法核实当前指标；保留历史核验日期，不能视为零新增。",
-        "statusNoteEn": "Current source or metrics unavailable; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1317,12 +1333,12 @@
             "detail": "Release feed lists Magpie v0.1.19 on Nov 1; not a popularity ranking. 资讯列表显示Magpie v0.1.19于11月1日发布；不代表热度排名。"
           }
         ],
-        "collectionStatus": "unavailable",
+        "collectionStatus": "historical",
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-26T01:02:27Z",
-        "statusNote": "本次页面不可读取或无法核实当前指标；保留历史核验日期，不能视为零新增。",
-        "statusNoteEn": "Current source or metrics unavailable; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1517,12 +1533,12 @@
             ]
           }
         ],
-        "collectionStatus": "partial",
-        "metricBasis": "candidate",
+        "collectionStatus": "historical",
+        "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "发现页不可审计；VESTRA使用第三方快照，VoicePad为预发布，DTL支持人数冲突未采纳。",
-        "statusNoteEn": "Discovery page unavailable; VESTRA is a third-party snapshot, VoicePad is prelaunch, and conflicting DTL counters were excluded.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1644,12 +1660,12 @@
             "detail": "Discovery and TypAir pages contained no auditable data; historical candidates retained. 分类页及TypAir项目页没有可审计内容，无法核实本周众筹状态或人数；保留历史候选。"
           }
         ],
-        "collectionStatus": "unavailable",
+        "collectionStatus": "historical",
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本次页面不可读取或无法核实当前指标；保留历史核验日期，不能视为零新增。",
-        "statusNoteEn": "Current source or metrics unavailable; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -2643,7 +2659,7 @@
           "technology": "25 mm heavy trackball and speaker-simulated scroll clicks",
           "summary": "Trackball with a heavy ball and sound feedback on a detent-free wheel.",
           "track": "Input and interaction",
-          "signal": "CoSTORY project snapshot: 1,612 buyers / ¥16,387,970; Nov 16 snapshot 1,357 / ¥14,613,742. Not a strict seven-day change.",
+          "signal": "CoSTORY homepage: 1,801 buyers / ¥17,973,822 on Nov 30; Nov 23 project-page snapshot: 1,612 / ¥16,387,970. Different page surfaces; comparison is indicative, not a strict seven-day rate.",
           "risk": "Delivery, acoustics, comfort and open-hardware license require validation.",
           "takeaway": "Test heavy-ball control and audible scroll feedback independently.",
           "openness": "Commercial presale; license unverified",
@@ -2660,7 +2676,7 @@
           "zh": {
             "summary": "先行销售的轨迹球，采用约48克重球和无卡点滚轮，并由扬声器发出提示音。",
             "track": "输入设备与交互",
-            "signal": "CoSTORY项目页快照：1,612名购买者／¥16,387,970；11月16日快照为1,357名／¥14,613,742。两次观察间隔不足严格7天。",
+            "signal": "11月30日 CoSTORY 首页累计 1,801 名购买者、17,973,822 日元；11月23日项目页快照为 1,612 人、16,387,970 日元。页面口径不同，仅供参考，不称严格周增量。",
             "takeaway": "可分别测试重球微操与滚动声音提示。",
             "risk": "交付、声音效果、舒适性及开源硬件许可待验证。",
             "technology": "25毫米重球与扬声器滚动提示",
@@ -2668,9 +2684,9 @@
             "openness": "商业先行销售；许可未核实",
             "selectionPath": "核心相关"
           },
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
-          "metricBasis": "snapshot_delta"
+          "observedAt": "2026-11-30T01:01:36Z",
+          "verifiedAt": "2026-11-30T01:01:36Z",
+          "metricBasis": "cumulative"
         },
         {
           "project": "duckyPad Pro",
@@ -2937,6 +2953,10 @@
           {
             "title": "Nov 23 supplement / 11月23日补充",
             "detail": "LocalDot is a core-relevance candidate; source project https://github.com/ale1800/LocalDot and independent coverage https://hackaday.com/2026/11/22/a-replacement-pcb-for-the-echo-dot/ . License and complete files unverified."
+          },
+          {
+            "title": "Nov 30 CoSTORY homepage / 11月30日首页",
+            "detail": "https://costory.jp/ Nape Pro SE: 1,801 buyers and JPY 17,973,822, cumulative homepage snapshot; prior project-page snapshot Nov 23. 本次为首页累计数据，与上次项目页来源不同。"
           }
         ],
         "metricDefinitions": [
@@ -3218,12 +3238,12 @@
             "detail": "Homepage trackball, touchpad and MIP prices appear unchanged. Split-keyboard index may be cached; no sales or new-launch conclusion. 首页轨迹球、触控板与MIP屏价格显示与上次相同；分体键盘页面和库存可能为缓存，不代表无新品或销量排名。"
           }
         ],
-        "collectionStatus": "partial",
+        "collectionStatus": "historical",
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-11-16T07:34:42Z",
-        "statusNote": "本次已检查来源，未逐项核实旧记录；保留历史日期，不代表零新增。",
-        "statusNoteEn": "Source checked; historical rows not individually reverified. This does not mean zero new projects.",
+        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
+        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
