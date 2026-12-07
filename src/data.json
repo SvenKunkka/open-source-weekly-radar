@@ -1,7 +1,7 @@
 {
   "surface": "dashboard",
   "title": "开源软硬件趋势雷达 | Open-source Technology Radar",
-  "generatedAt": "2026-11-30T01:01:36Z",
+  "generatedAt": "2026-12-07T01:02:13Z",
   "status": "observed",
   "filters": [],
   "queries": {
@@ -9,169 +9,129 @@
       "rows": [
         {
           "rank": 1,
-          "project": "plannotator",
-          "owner": "backnotprop",
-          "weeklyStars": 14429,
-          "totalStars": 14429,
-          "weeklyGain": 2815,
-          "forks": 1430,
+          "project": "formal-math",
+          "owner": "anthropics",
+          "weeklyStars": 2130,
+          "totalStars": 2130,
+          "weeklyGain": 949,
+          "forks": 272,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-          "url": "https://github.com/backnotprop/plannotator",
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
+          "summary": "Lean formal mathematics research",
+          "url": "https://github.com/anthropics/formal-math",
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "用于审阅和反馈 AI Agent 计划与代码的协作工具。"
+            "summary": "Lean 形式化数学研究。"
           }
         },
         {
           "rank": 2,
-          "project": "stitch-skills",
-          "owner": "google-labs-code",
-          "weeklyStars": 11922,
-          "totalStars": 11922,
-          "weeklyGain": 2683,
-          "forks": 1475,
+          "project": "awesome-design-md",
+          "owner": "VoltAgent",
+          "weeklyStars": 135793,
+          "totalStars": 135793,
+          "weeklyGain": 5939,
+          "forks": 14902,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-          "url": "https://github.com/google-labs-code/stitch-skills",
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
+          "summary": "Collection of design system descriptions for coding agents",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "适配 Stitch MCP 的 Agent Skills 技能库。"
+            "summary": "供编程智能体使用的设计系统描述合集。"
           }
         },
         {
           "rank": 3,
-          "project": "modern-web-guidance-src",
-          "owner": "GoogleChrome",
-          "weeklyStars": 10208,
-          "totalStars": 10208,
-          "weeklyGain": 3575,
-          "forks": 810,
+          "project": "heretic",
+          "owner": "p-e-w",
+          "weeklyStars": 46041,
+          "totalStars": 46041,
+          "weeklyGain": 2057,
+          "forks": 8949,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "Keep your coding agent up to date with the latest web best practices",
-          "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
+          "summary": "Training-free modification of language models",
+          "url": "https://github.com/p-e-w/heretic",
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "为编程 Agent 提供现代网页开发最佳实践。"
+            "summary": "无需训练的语言模型修改工具。"
           }
         },
         {
           "rank": 4,
-          "project": "open-code-review",
-          "owner": "alibaba",
-          "weeklyStars": 55418,
-          "totalStars": 55418,
-          "weeklyGain": 3700,
-          "forks": 4604,
+          "project": "last30days-skill",
+          "owner": "mvanhorn",
+          "weeklyStars": 81453,
+          "totalStars": 81453,
+          "weeklyGain": 4233,
+          "forks": 7580,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "url": "https://github.com/alibaba/open-code-review",
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
+          "summary": "Agent skill for researching recent public discussions",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "结合规则管线与大模型的代码审查工具。"
+            "summary": "检索近期公开讨论的智能体技能。"
           }
         },
         {
           "rank": 5,
-          "project": "last30days-skill",
-          "owner": "mvanhorn",
-          "weeklyStars": 72720,
-          "totalStars": 72720,
-          "weeklyGain": 4731,
-          "forks": 6425,
+          "project": "autoclip",
+          "owner": "zhouxiaoka",
+          "weeklyStars": 22650,
+          "totalStars": 22650,
+          "weeklyGain": 4162,
+          "forks": 3128,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
+          "summary": "Local-first video clipping and MCP server",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "跨多个公开平台检索近期话题的 Agent 技能。"
+            "summary": "本地优先的视频剪辑工具与 MCP 服务。"
           }
         },
         {
           "rank": 6,
-          "project": "chrome-devtools-mcp",
-          "owner": "ChromeDevTools",
-          "weeklyStars": 58843,
-          "totalStars": 58843,
-          "weeklyGain": 2268,
-          "forks": 4916,
+          "project": "orca",
+          "owner": "stablyai",
+          "weeklyStars": 160226,
+          "totalStars": 160226,
+          "weeklyGain": 15240,
+          "forks": 10326,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "Chrome DevTools for coding agents",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
+          "summary": "Run and manage fleets of coding agents",
+          "url": "https://github.com/stablyai/orca",
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "供编程 Agent 使用的 Chrome 开发工具接口。"
-          }
-        },
-        {
-          "rank": 7,
-          "project": "claude-trading-skills",
-          "owner": "tradermonty",
-          "weeklyStars": 7792,
-          "totalStars": 7792,
-          "weeklyGain": 2616,
-          "forks": 1496,
-          "category": "Software / developer tools",
-          "region": "Global community",
-          "summary": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-          "url": "https://github.com/tradermonty/claude-trading-skills",
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
-          "metricBasis": "strict_7d",
-          "zh": {
-            "category": "软件／开发工具",
-            "summary": "面向股票投资研究的 Claude Code 技能集合。"
-          }
-        },
-        {
-          "rank": 8,
-          "project": "ag-ui",
-          "owner": "ag-ui-protocol",
-          "weeklyStars": 21195,
-          "totalStars": 21195,
-          "weeklyGain": 3620,
-          "forks": 2157,
-          "category": "Software / developer tools",
-          "region": "Global community",
-          "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-          "url": "https://github.com/ag-ui-protocol/ag-ui",
-          "observedAt": "2026-11-23T01:03:03Z",
-          "verifiedAt": "2026-11-23T01:03:03Z",
-          "metricBasis": "strict_7d",
-          "zh": {
-            "category": "软件／开发工具",
-            "summary": "连接智能体与前端应用的交互协议。"
+            "summary": "运行和管理多个编程智能体。"
           }
         }
       ],
       "source": {
         "label": "GitHub Trending weekly / GitHub 周榜",
         "href": "https://github.com/trending?since=weekly",
-        "executedAt": "2026-11-23T01:03:03Z",
+        "executedAt": "2026-12-07T01:01:36Z",
         "filters": [
           "Official GitHub weekly Trending, first eight in page order.",
           "weeklyStars is a compatibility field holding cumulative stars; weeklyGain is the official week figure."
@@ -192,6 +152,10 @@
           {
             "title": "Nov 2 collection / 11月2日采集",
             "detail": "GitHub weekly view unavailable. Selected daily-trending, Trendshift weekly candidates and a user-tracked repository; stars are cumulative, not weekly growth or a unified ranking. GitHub周榜不可读取；列出当日榜语音候选、Trendshift周榜候选与用户关注项目。数值为GitHub累计Star，不是周增量，不构成同一榜单。"
+          },
+          {
+            "title": "Dec 7 / 12月7日",
+            "detail": "https://github.com/trending?since=weekly ; weeklyGain is the displayed weekly gain; totalStars and compatibility weeklyStars are cumulative."
           }
         ],
         "metricDefinitions": [
@@ -213,12 +177,12 @@
             ]
           }
         ],
-        "collectionStatus": "historical",
-        "metricBasis": "historical",
-        "observedAt": "2026-11-23T01:03:03Z",
-        "verifiedAt": "2026-11-23T01:03:03Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "collectionStatus": "fresh",
+        "metricBasis": "strict_7d",
+        "observedAt": "2026-12-07T01:01:36Z",
+        "verifiedAt": "2026-12-07T01:01:36Z",
+        "statusNote": "GitHub Trending 周榜公开直连 HTTP 200；周增量与累计 Star 分别记录，列出榜单前6项。",
+        "statusNoteEn": "GitHub weekly Trending fetched directly (HTTP 200); weekly gains and cumulative stars are separate; first six entries shown.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -298,8 +262,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:27:30Z",
         "verifiedAt": "2026-11-23T01:27:30Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -406,12 +370,12 @@
             ]
           }
         ],
-        "collectionStatus": "partial",
-        "metricBasis": "cumulative",
+        "collectionStatus": "historical",
+        "metricBasis": "historical",
         "observedAt": "2026-11-30T01:01:36Z",
         "verifiedAt": "2026-11-30T01:01:36Z",
-        "statusNote": "11月25日报道单手输入改装；23条为累计评论，改装本身是历史案例。旧条目保留原核验时间。",
-        "statusNoteEn": "Nov 25 report on a historical keyboard modification; 23 cumulative comments, not weekly growth. Older entries retain their verification dates.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-11-16T01:00:00Z",
@@ -630,8 +594,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -641,6 +605,28 @@
     },
     "maker_platforms_current": {
       "rows": [
+        {
+          "platform": "Arduino Project Hub",
+          "project": "Domuno",
+          "url": "https://projecthub.arduino.cc/pkowalski/domuno-local-ai-voice-assistant-on-arduino-ventuno-q-942fab",
+          "links": [
+            "https://github.com/p4vv37/domuno",
+            "https://pkowalski.com/arduino-local-agent/"
+          ],
+          "signal": "Arduino homepage trending candidate; project page inaccessible in this run; 743 displayed on homepage without verified metric label.",
+          "stage": "Maker software demonstration",
+          "category": "Local voice / AI input",
+          "summary": "A local Home Assistant voice assistant on Arduino VENTUNO Q using Whisper, Qwen and Pocket TTS; optional web tools can contact external services. Repository license scope needs review.",
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
+          "metricBasis": "candidate",
+          "zh": {
+            "signal": "Arduino 首页趋势候选；本次项目详情页无法读取，首页显示743但指标标签未核实。",
+            "stage": "创客软件演示",
+            "category": "本地语音／AI 输入",
+            "summary": "基于 Arduino VENTUNO Q 的 Home Assistant 本地语音助手，使用 Whisper、Qwen 和 Pocket TTS；可选网络工具会访问外部服务，仓库许可范围仍需核查。"
+          }
+        },
         {
           "platform": "Arduino Project Hub",
           "project": "UNO Q Racing Joypad",
@@ -877,12 +863,12 @@
             "detail": "Public read of https://youcanjustbuildthings.openai.chatgpt.site/ on 2026-11-03T11:29:59Z returned only the page shell. No project list or vote count verified; unavailable is not zero."
           }
         ],
-        "collectionStatus": "historical",
-        "metricBasis": "historical",
-        "observedAt": "2026-11-23T01:27:30Z",
+        "collectionStatus": "partial",
+        "metricBasis": "candidate",
+        "observedAt": "2026-12-07T01:01:36Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "Arduino 首页与 Domuno 作者原文可读；其他平台未逐项复核，保留历史日期。",
+        "statusNoteEn": "Arduino homepage and Domuno author article accessible; other platform rows not individually reverified.",
         "platformResults": [
           {
             "platform": "Hackster.io",
@@ -929,6 +915,13 @@
             "statusNote": "11月19日发布的 UNO Q Racing Joypad，累计浏览和点赞为观察时快照；非周增量。",
             "observedAt": "2026-11-23T01:27:30Z",
             "verifiedAt": "2026-11-23T01:27:30Z"
+          },
+          {
+            "platform": "Arduino Project Hub",
+            "collectionStatus": "partial",
+            "metricBasis": "candidate",
+            "statusNote": "首页识别 Domuno；项目详情本次无法读取，作者文章与仓库可读。",
+            "observedAt": "2026-12-07T01:01:36Z"
           }
         ],
         "previousExecutedAt": "2026-10-26T01:02:27Z",
@@ -1023,8 +1016,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1219,8 +1212,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-09-02",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1283,8 +1276,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1337,8 +1330,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-26T01:02:27Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1485,6 +1478,29 @@
             "category": "输入设备",
             "summary": "24键磁轴宏键盘；第三方支持人数存在冲突。"
           }
+        },
+        {
+          "rank": 8,
+          "project": "CYBERBOARD AI",
+          "backers": null,
+          "raisedDisplay": "Unverified tracker figures",
+          "status": "Crowdfunding candidate / current metrics unverified",
+          "category": "AI voice keyboard",
+          "summary": "75% keyboard with voice input and supported hardware control; official FAQ confirms built-in microphones and speakers. Tracker figures conflict or appear implausible and are excluded.",
+          "url": "https://www.kickstarter.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control",
+          "links": [
+            "https://www.kickstarter.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control/faqs",
+            "https://www.backerkit.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control"
+          ],
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
+          "metricBasis": "candidate",
+          "zh": {
+            "raisedDisplay": "第三方数值异常，暂不采用",
+            "status": "当前众筹候选／实时指标未核实",
+            "category": "语音 AI 键盘",
+            "summary": "75% 键盘整合语音输入与部分硬件控制；官方问答确认内置麦克风及扬声器。第三方指标异常，暂不采用。"
+          }
         }
       ],
       "source": {
@@ -1533,12 +1549,12 @@
             ]
           }
         ],
-        "collectionStatus": "historical",
-        "metricBasis": "historical",
-        "observedAt": "2026-11-23T01:03:03Z",
+        "collectionStatus": "partial",
+        "metricBasis": "candidate",
+        "observedAt": "2026-12-07T01:01:36Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "补充 CYBERBOARD AI 候选；官方发现页未返回可读内容，第三方计数异常，其他项目保留历史核验日期。",
+        "statusNoteEn": "Added CYBERBOARD AI as candidate; discovery page unreadable and tracker numbers implausible; other rows retain historical verification dates.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1664,8 +1680,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -2916,6 +2932,123 @@
             "summary": "面向第三代 Echo Dot 的替换主板，保留原有麦克风并接入本地 Home Assistant 语音系统；硬件和固件仍在开发。",
             "selectionPath": "核心相关"
           }
+        },
+        {
+          "project": "Domuno",
+          "track": "Local AI voice input",
+          "signal": "Arduino homepage trending candidate; author updated project Nov 25; no verified weekly view delta.",
+          "stage": "Maker demonstration",
+          "technology": "Whisper speech recognition, Qwen language model, Pocket TTS, Home Assistant",
+          "risk": "Latency, power, microphone performance, privacy settings and complete license scope require verification.",
+          "takeaway": "Keychron can test a push-to-talk desktop input device with local inference, a hardware mute and explicit cloud-tool controls.",
+          "url": "https://github.com/p4vv37/domuno",
+          "links": [
+            "https://projecthub.arduino.cc/pkowalski/domuno-local-ai-voice-assistant-on-arduino-ventuno-q-942fab",
+            "https://pkowalski.com/arduino-local-agent/"
+          ],
+          "isHardware": false,
+          "openness": "Public software repository; license scope unverified",
+          "observedAt": "2026-12-07T01:01:36Z",
+          "verifiedAt": "2026-12-07T01:01:36Z",
+          "metricBasis": "candidate",
+          "inputRelevance": 5,
+          "aiInput": 5,
+          "breakthrough": 4,
+          "potential": 4,
+          "wonder": 4,
+          "heat": 2,
+          "selectionPath": "Core / 核心相关",
+          "score": 88,
+          "priority": 2,
+          "summary": "Maker voice assistant using an Arduino VENTUNO Q and Home Assistant; speech recognition and language model run locally, while optional web tools access external services.",
+          "zh": {
+            "track": "本地 AI 语音输入",
+            "signal": "Arduino 首页趋势候选；作者于11月25日更新项目；无可核实的周浏览增量。",
+            "stage": "创客演示",
+            "technology": "Whisper 语音识别、Qwen 模型、Pocket TTS 与 Home Assistant",
+            "risk": "延迟、功耗、麦克风表现、隐私设置及完整许可范围均待验证。",
+            "takeaway": "Keychron 可探索本地推理、实体静音及明确云端工具开关的按键语音输入设备。",
+            "openness": "软件仓库公开；许可范围未核实",
+            "summary": "在 Arduino VENTUNO Q 与 Home Assistant 上运行的创客语音助手，本地完成语音识别及模型推理；可选联网工具会访问外部服务。",
+            "selectionPath": "核心相关"
+          }
+        },
+        {
+          "project": "XINGMENG A75 HE",
+          "track": "Hall effect keyboard",
+          "signal": "IT Home Dec 1 report; launch price RMB 349, no verified sales metrics",
+          "stage": "Commercial launch reported",
+          "technology": "Tri-mode, magnetic switches, reported 0.01 mm rapid trigger",
+          "risk": "Advertised performance, power, wireless latency and open-source status unverified.",
+          "takeaway": "Keychron: compare cost, wireless behavior and RT performance against entry-level HE.",
+          "openness": "Commercial; source and hardware license unverified",
+          "summary": "Tri-mode Hall effect keyboard reported at an introductory RMB 349; specs are manufacturer claims pending independent testing.",
+          "url": "https://www.ithome.com/1/035/301.htm",
+          "links": [],
+          "isHardware": true,
+          "observedAt": "2026-12-07T01:02:13Z",
+          "verifiedAt": "2026-12-07T01:02:13Z",
+          "metricBasis": "candidate",
+          "inputRelevance": 5,
+          "aiInput": 1,
+          "breakthrough": 2,
+          "potential": 4,
+          "wonder": 2,
+          "heat": 2,
+          "score": 60,
+          "selectionPath": "Core / 核心相关",
+          "priority": 2,
+          "zh": {
+            "track": "磁轴键盘",
+            "signal": "IT之家12月1日报道首发价349元；销量未核实。",
+            "stage": "媒体报道上市",
+            "technology": "三模连接、磁轴与标称0.01毫米快速触发",
+            "risk": "实际性能、功耗、无线延迟和开源状态待核实。",
+            "takeaway": "Keychron 可对比入门磁轴产品的成本、无线表现与快速触发性能。",
+            "openness": "商业产品；源码及硬件许可未核实",
+            "summary": "三模磁轴键盘，媒体报道首发价349元；性能参数为厂商宣称，需独立测试。",
+            "selectionPath": "核心相关"
+          }
+        },
+        {
+          "project": "CYBERBOARD AI",
+          "track": "AI voice keyboard",
+          "signal": "Official FAQ and third-party campaign listing; funding and supporter metrics unverified",
+          "stage": "Crowdfunding candidate",
+          "technology": "75% mechanical keyboard, built-in microphones and speakers, supported hardware control",
+          "risk": "Voice privacy, supported devices, subscriptions, delivery and tracker counters unverified.",
+          "takeaway": "Keychron: evaluate physical mute, locally processed voice and explicit confirmation for hardware actions.",
+          "openness": "Commercial; source and design license unverified",
+          "summary": "75% mechanical keyboard combining typing, voice interaction and supported hardware control; current campaign metrics remain unverified.",
+          "url": "https://www.kickstarter.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control",
+          "links": [
+            "https://www.kickstarter.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control/faqs",
+            "https://www.backerkit.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control"
+          ],
+          "isHardware": true,
+          "observedAt": "2026-12-07T01:02:13Z",
+          "verifiedAt": "2026-12-07T01:02:13Z",
+          "metricBasis": "candidate",
+          "inputRelevance": 5,
+          "aiInput": 4,
+          "breakthrough": 3,
+          "potential": 4,
+          "wonder": 3,
+          "heat": 2,
+          "score": 78,
+          "selectionPath": "Core / 核心相关",
+          "priority": 2,
+          "zh": {
+            "track": "语音 AI 键盘",
+            "signal": "官方问答与第三方项目列表可读；筹款和支持人数暂未核实。",
+            "stage": "众筹候选",
+            "technology": "75% 机械键盘、内置麦克风与扬声器及支持的硬件控制",
+            "risk": "语音隐私、支持设备、订阅、交付及第三方计数待核实。",
+            "takeaway": "Keychron 可评估实体静音、本地语音处理和硬件操作确认。",
+            "openness": "商业产品；源码和设计许可未核实",
+            "summary": "集成打字、语音交互及部分硬件控制的75%机械键盘；当前众筹数值尚未核实。",
+            "selectionPath": "核心相关"
+          }
         }
       ],
       "source": {
@@ -2957,6 +3090,10 @@
           {
             "title": "Nov 30 CoSTORY homepage / 11月30日首页",
             "detail": "https://costory.jp/ Nape Pro SE: 1,801 buyers and JPY 17,973,822, cumulative homepage snapshot; prior project-page snapshot Nov 23. 本次为首页累计数据，与上次项目页来源不同。"
+          },
+          {
+            "title": "Dec 7 research / 12月7日调研",
+            "detail": "Domuno: https://pkowalski.com/arduino-local-agent/ and https://github.com/p4vv37/domuno ; local models, optional tools access external APIs."
           }
         ],
         "metricDefinitions": [
@@ -2999,10 +3136,10 @@
         ],
         "collectionStatus": "partial",
         "metricBasis": "candidate",
-        "observedAt": "2026-11-23T01:03:03Z",
+        "observedAt": "2026-12-07T01:01:36Z",
         "verifiedAt": "2026-11-23T01:03:03Z",
-        "statusNote": "新增VoicePad、DTL HE24和MIT扑翼机器人；已复查Nape Pro SE及VESTRA，其他项目保留原日期。",
-        "statusNoteEn": "Added VoicePad, DTL HE24 and MIT microrobot; refreshed Nape Pro SE and VESTRA. Other rows retain their dates.",
+        "statusNote": "新增 Domuno；其余项目未逐项复核，保留历史日期。",
+        "statusNoteEn": "Added Domuno; remaining watchlist records not individually reverified and retain historical dates.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -3242,8 +3379,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-11-16T07:34:42Z",
-        "statusNote": "本期尚未逐项核实该栏目数据，保留原核验日期；不能推断没有新增。",
-        "statusNoteEn": "Rows have not been individually reverified this week; historical verification dates retained. This does not mean zero additions.",
+        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
+        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
