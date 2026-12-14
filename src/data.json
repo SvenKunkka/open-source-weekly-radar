@@ -1,7 +1,7 @@
 {
   "surface": "dashboard",
   "title": "开源软硬件趋势雷达 | Open-source Technology Radar",
-  "generatedAt": "2026-12-07T01:02:13Z",
+  "generatedAt": "2026-12-14T01:03:22Z",
   "status": "observed",
   "filters": [],
   "queries": {
@@ -9,129 +9,109 @@
       "rows": [
         {
           "rank": 1,
-          "project": "formal-math",
-          "owner": "anthropics",
-          "weeklyStars": 2130,
-          "totalStars": 2130,
-          "weeklyGain": 949,
-          "forks": 272,
+          "project": "magnitude",
+          "owner": "magnitudedev",
+          "weeklyStars": 19026,
+          "totalStars": 19026,
+          "weeklyGain": 8800,
+          "forks": 1605,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "Lean formal mathematics research",
-          "url": "https://github.com/anthropics/formal-math",
-          "observedAt": "2026-12-07T01:01:36Z",
-          "verifiedAt": "2026-12-07T01:01:36Z",
+          "summary": "Inference engine spreading models across GPU, RAM and SSD",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "observedAt": "2026-12-14T01:03:22Z",
+          "verifiedAt": "2026-12-14T01:03:22Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "Lean 形式化数学研究。"
+            "summary": "利用显存、内存与硬盘运行模型的推理引擎。"
           }
         },
         {
           "rank": 2,
-          "project": "awesome-design-md",
-          "owner": "VoltAgent",
-          "weeklyStars": 135793,
-          "totalStars": 135793,
-          "weeklyGain": 5939,
-          "forks": 14902,
+          "project": "icm-architect",
+          "owner": "RinDig",
+          "weeklyStars": 12001,
+          "totalStars": 12001,
+          "weeklyGain": 5251,
+          "forks": 1026,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "Collection of design system descriptions for coding agents",
-          "url": "https://github.com/VoltAgent/awesome-design-md",
-          "observedAt": "2026-12-07T01:01:36Z",
-          "verifiedAt": "2026-12-07T01:01:36Z",
+          "summary": "Agent skill for process and workspace design",
+          "url": "https://github.com/RinDig/icm-architect",
+          "observedAt": "2026-12-14T01:03:22Z",
+          "verifiedAt": "2026-12-14T01:03:22Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "供编程智能体使用的设计系统描述合集。"
-          }
-        },
-        {
-          "rank": 3,
-          "project": "heretic",
-          "owner": "p-e-w",
-          "weeklyStars": 46041,
-          "totalStars": 46041,
-          "weeklyGain": 2057,
-          "forks": 8949,
-          "category": "Software / developer tools",
-          "region": "Global community",
-          "summary": "Training-free modification of language models",
-          "url": "https://github.com/p-e-w/heretic",
-          "observedAt": "2026-12-07T01:01:36Z",
-          "verifiedAt": "2026-12-07T01:01:36Z",
-          "metricBasis": "strict_7d",
-          "zh": {
-            "category": "软件／开发工具",
-            "summary": "无需训练的语言模型修改工具。"
-          }
-        },
-        {
-          "rank": 4,
-          "project": "last30days-skill",
-          "owner": "mvanhorn",
-          "weeklyStars": 81453,
-          "totalStars": 81453,
-          "weeklyGain": 4233,
-          "forks": 7580,
-          "category": "Software / developer tools",
-          "region": "Global community",
-          "summary": "Agent skill for researching recent public discussions",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "observedAt": "2026-12-07T01:01:36Z",
-          "verifiedAt": "2026-12-07T01:01:36Z",
-          "metricBasis": "strict_7d",
-          "zh": {
-            "category": "软件／开发工具",
-            "summary": "检索近期公开讨论的智能体技能。"
+            "summary": "面向流程与工作区设计的智能体技能。"
           }
         },
         {
           "rank": 5,
-          "project": "autoclip",
-          "owner": "zhouxiaoka",
-          "weeklyStars": 22650,
-          "totalStars": 22650,
-          "weeklyGain": 4162,
-          "forks": 3128,
+          "project": "basalt",
+          "owner": "jesdga95",
+          "weeklyStars": 6794,
+          "totalStars": 6794,
+          "weeklyGain": 3397,
+          "forks": 1145,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "Local-first video clipping and MCP server",
-          "url": "https://github.com/zhouxiaoka/autoclip",
-          "observedAt": "2026-12-07T01:01:36Z",
-          "verifiedAt": "2026-12-07T01:01:36Z",
+          "summary": "Local inference engine for NVIDIA Blackwell",
+          "url": "https://github.com/jesdga95/basalt",
+          "observedAt": "2026-12-14T01:03:22Z",
+          "verifiedAt": "2026-12-14T01:03:22Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "本地优先的视频剪辑工具与 MCP 服务。"
+            "summary": "面向 NVIDIA Blackwell 的本地推理引擎。"
           }
         },
         {
-          "rank": 6,
-          "project": "orca",
-          "owner": "stablyai",
-          "weeklyStars": 160226,
-          "totalStars": 160226,
-          "weeklyGain": 15240,
-          "forks": 10326,
+          "rank": 7,
+          "project": "openui",
+          "owner": "thesysdev",
+          "weeklyStars": 23404,
+          "totalStars": 23404,
+          "weeklyGain": 4643,
+          "forks": 1644,
           "category": "Software / developer tools",
           "region": "Global community",
-          "summary": "Run and manage fleets of coding agents",
-          "url": "https://github.com/stablyai/orca",
-          "observedAt": "2026-12-07T01:01:36Z",
-          "verifiedAt": "2026-12-07T01:01:36Z",
+          "summary": "Open standard for generative user interfaces",
+          "url": "https://github.com/thesysdev/openui",
+          "observedAt": "2026-12-14T01:03:22Z",
+          "verifiedAt": "2026-12-14T01:03:22Z",
           "metricBasis": "strict_7d",
           "zh": {
             "category": "软件／开发工具",
-            "summary": "运行和管理多个编程智能体。"
+            "summary": "生成式界面开放标准。"
+          }
+        },
+        {
+          "rank": 10,
+          "project": "orca",
+          "owner": "stablyai",
+          "weeklyStars": 179725,
+          "totalStars": 179725,
+          "weeklyGain": 19830,
+          "forks": 11593,
+          "category": "Software / developer tools",
+          "region": "Global community",
+          "summary": "Manage a fleet of coding agents",
+          "url": "https://github.com/stablyai/orca",
+          "observedAt": "2026-12-14T01:03:22Z",
+          "verifiedAt": "2026-12-14T01:03:22Z",
+          "metricBasis": "strict_7d",
+          "zh": {
+            "category": "软件／开发工具",
+            "summary": "管理多个编程智能体。"
           }
         }
       ],
       "source": {
         "label": "GitHub Trending weekly / GitHub 周榜",
         "href": "https://github.com/trending?since=weekly",
-        "executedAt": "2026-12-07T01:01:36Z",
+        "executedAt": "2026-12-14T01:03:22Z",
         "filters": [
           "Official GitHub weekly Trending, first eight in page order.",
           "weeklyStars is a compatibility field holding cumulative stars; weeklyGain is the official week figure."
@@ -156,6 +136,10 @@
           {
             "title": "Dec 7 / 12月7日",
             "detail": "https://github.com/trending?since=weekly ; weeklyGain is the displayed weekly gain; totalStars and compatibility weeklyStars are cumulative."
+          },
+          {
+            "title": "Dec 14 / 12月14日",
+            "detail": "https://github.com/trending?since=weekly ; selected original ranks 1, 2, 5, 7, 10. weeklyGain is shown weekly gain; totalStars and legacy weeklyStars are cumulative."
           }
         ],
         "metricDefinitions": [
@@ -177,12 +161,12 @@
             ]
           }
         ],
-        "collectionStatus": "fresh",
+        "collectionStatus": "partial",
         "metricBasis": "strict_7d",
-        "observedAt": "2026-12-07T01:01:36Z",
-        "verifiedAt": "2026-12-07T01:01:36Z",
-        "statusNote": "GitHub Trending 周榜公开直连 HTTP 200；周增量与累计 Star 分别记录，列出榜单前6项。",
-        "statusNoteEn": "GitHub weekly Trending fetched directly (HTTP 200); weekly gains and cumulative stars are separate; first six entries shown.",
+        "observedAt": "2026-12-14T01:03:22Z",
+        "verifiedAt": "2026-12-14T01:03:22Z",
+        "statusNote": "GitHub Trending 周榜直连 HTTP 200；精选原始排名1、2、5、7、10，周增量与累计 Star 分开记录。",
+        "statusNoteEn": "Direct GitHub Trending response HTTP 200; selected original ranks 1, 2, 5, 7 and 10; weekly gains are separate from cumulative stars.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -262,8 +246,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:27:30Z",
         "verifiedAt": "2026-11-23T01:27:30Z",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -374,8 +358,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-30T01:01:36Z",
         "verifiedAt": "2026-11-30T01:01:36Z",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-11-16T01:00:00Z",
@@ -594,8 +578,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -863,12 +847,12 @@
             "detail": "Public read of https://youcanjustbuildthings.openai.chatgpt.site/ on 2026-11-03T11:29:59Z returned only the page shell. No project list or vote count verified; unavailable is not zero."
           }
         ],
-        "collectionStatus": "partial",
-        "metricBasis": "candidate",
+        "collectionStatus": "historical",
+        "metricBasis": "historical",
         "observedAt": "2026-12-07T01:01:36Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "Arduino 首页与 Domuno 作者原文可读；其他平台未逐项复核，保留历史日期。",
-        "statusNoteEn": "Arduino homepage and Domuno author article accessible; other platform rows not individually reverified.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "platformResults": [
           {
             "platform": "Hackster.io",
@@ -1016,8 +1000,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1212,8 +1196,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-09-02",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1276,8 +1260,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1330,8 +1314,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-26T01:02:27Z",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1549,12 +1533,12 @@
             ]
           }
         ],
-        "collectionStatus": "partial",
-        "metricBasis": "candidate",
+        "collectionStatus": "historical",
+        "metricBasis": "historical",
         "observedAt": "2026-12-07T01:01:36Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "补充 CYBERBOARD AI 候选；官方发现页未返回可读内容，第三方计数异常，其他项目保留历史核验日期。",
-        "statusNoteEn": "Added CYBERBOARD AI as candidate; discovery page unreadable and tracker numbers implausible; other rows retain historical verification dates.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -1680,8 +1664,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-10-19T06:38:29Z",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -3049,6 +3033,42 @@
             "summary": "集成打字、语音交互及部分硬件控制的75%机械键盘；当前众筹数值尚未核实。",
             "selectionPath": "核心相关"
           }
+        },
+        {
+          "project": "MelGeek Centauri80 Rei Edition HE",
+          "track": "Screen keyboard / Hall effect",
+          "signal": "Official store snapshot: 325 PPI OLED touch screen and $459 listed price; release date and sales unverified.",
+          "stage": "Commercial listing",
+          "technology": "Hall-effect magnetic switches, OLED touch screen and multi-MCU architecture",
+          "risk": "Delivery, touch latency, screen interface, firmware openness and actual input performance require verification.",
+          "takeaway": "Keychron: benchmark touch-screen workflows and display MCU integration for screen-equipped keyboards.",
+          "openness": "Commercial; source and hardware license unverified",
+          "summary": "Commercial magnetic keyboard integrating an OLED touchscreen; the manufacturer lists a 325 PPI panel and distributed multi-MCU architecture.",
+          "url": "https://www.melgeek.com/products/centauri80-rei-edition-he-gaming-keyboard",
+          "isHardware": true,
+          "observedAt": "2026-12-14T01:03:22Z",
+          "verifiedAt": "2026-12-14T01:03:22Z",
+          "metricBasis": "candidate",
+          "inputRelevance": 5,
+          "aiInput": 1,
+          "breakthrough": 3,
+          "potential": 3,
+          "wonder": 3,
+          "heat": 2,
+          "score": 63,
+          "selectionPath": "Core / 核心相关",
+          "priority": 2,
+          "zh": {
+            "track": "屏幕键盘／磁轴",
+            "signal": "官网商品页标注325 PPI OLED 触摸屏及459美元价格；发布日期和销量未核实。",
+            "stage": "商业商品展示",
+            "technology": "霍尔磁轴、OLED 触摸屏与多 MCU 架构",
+            "risk": "交付、触摸延迟、屏幕接口、固件开放程度和实际输入性能待验证。",
+            "takeaway": "Keychron 可对照触屏工作流和显示与 MCU 的集成方式。",
+            "openness": "商业产品；源码与硬件许可未核实",
+            "summary": "集成 OLED 触摸屏的商业磁轴键盘；厂商标注屏幕为325 PPI，并采用分布式多 MCU 架构。",
+            "selectionPath": "核心相关"
+          }
         }
       ],
       "source": {
@@ -3094,6 +3114,10 @@
           {
             "title": "Dec 7 research / 12月7日调研",
             "detail": "Domuno: https://pkowalski.com/arduino-local-agent/ and https://github.com/p4vv37/domuno ; local models, optional tools access external APIs."
+          },
+          {
+            "title": "Dec 14 research / 12月14日调研",
+            "detail": "Directories: https://github.com/sindresorhus/awesome ; https://github.com/delftopenhardware/awesome-open-hardware ; https://github.com/qmk/keyboard_awesome ; https://github.com/Keycapsss/awesome-mechanical-keyboard ; catalog entries not treated as newly released."
           }
         ],
         "metricDefinitions": [
@@ -3136,10 +3160,10 @@
         ],
         "collectionStatus": "partial",
         "metricBasis": "candidate",
-        "observedAt": "2026-12-07T01:01:36Z",
+        "observedAt": "2026-12-14T01:03:22Z",
         "verifiedAt": "2026-11-23T01:03:03Z",
-        "statusNote": "新增 Domuno；其余项目未逐项复核，保留历史日期。",
-        "statusNoteEn": "Added Domuno; remaining watchlist records not individually reverified and retain historical dates.",
+        "statusNote": "本期新增 MelGeek 磁轴触屏键盘观察；旧项目未逐项复核，保留历史日期。",
+        "statusNoteEn": "Added MelGeek Hall-effect touchscreen keyboard observation; older records not individually reverified.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
@@ -3244,6 +3268,24 @@
             "metricBasis": "snapshot_delta",
             "observedAt": "2026-11-23T01:03:03Z",
             "statusNote": "Nape Pro SE详情页已核查；首页与详情快照可能不一致。"
+          },
+          {
+            "platform": "Awesome directories",
+            "url": "https://github.com/sindresorhus/awesome",
+            "collectionStatus": "partial",
+            "metricBasis": "historical",
+            "observedAt": "2026-12-14T01:03:22Z",
+            "statusNote": "读取 Awesome、Open Hardware、QMK Keyboard Awesome 与 Keebfolio 目录页面；尚未完成原始项目逐一核验，目录条目不能作为本周新增。",
+            "statusNoteEn": "Read Awesome, Open Hardware, QMK Keyboard Awesome and Keebfolio directories; original projects not individually verified and directory entries are not weekly additions."
+          },
+          {
+            "platform": "CoSTORY",
+            "url": "https://costory.jp/",
+            "collectionStatus": "partial",
+            "metricBasis": "cumulative",
+            "observedAt": "2026-12-14T01:03:22Z",
+            "statusNote": "首页观察 Orca echo 4,199位购买者、61,883,278日元；累计快照，页面抓取时间可能有缓存，项目详情及价格未完成复核。",
+            "statusNoteEn": "Homepage index shows 4,199 Orca echo buyers and JPY 61,883,278 cumulative; caching possible and detail page not rechecked."
           }
         ],
         "searchCoverage": [
@@ -3379,8 +3421,8 @@
         "metricBasis": "historical",
         "observedAt": "2026-11-23T01:03:03Z",
         "verifiedAt": "2026-11-16T07:34:42Z",
-        "statusNote": "本期未逐项复核该栏目，保留历史数据与核验日期；不代表零新增。",
-        "statusNoteEn": "Rows not individually reverified this week; historical data and verification dates retained. This does not imply zero new items.",
+        "statusNote": "本期未逐项复核全部记录；历史数据保留原核验日期，不代表零新增。",
+        "statusNoteEn": "Not all rows were reverified this week; historical verification dates retained. This does not imply zero additions.",
         "previousExecutedAt": "2026-10-26T01:02:27Z",
         "reviewWindow": {
           "start": "2026-10-26T01:00:00Z",
